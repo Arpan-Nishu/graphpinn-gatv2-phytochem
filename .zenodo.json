@@ -1,0 +1,22 @@
+{
+  "title": "GraphPINN-GATv2: Physics-Informed Molecular Graph Attention Network with Murcko-Disjoint INT8 Quantization",
+  "upload_type": "software",
+  "description": "Native PyTorch EdgeGATv2 molecular affinity predictor trained on 1,247 phytochemical metabolites with strict Bemis-Murcko scaffold-disjoint evaluation (0 shared scaffolds), INT8 quantization (3.721x compression), and thermodynamic hinge constraints.",
+  "creators": [
+    {
+      "name": "Nishu, Arpan",
+      "affiliation": "Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India"
+    }
+  ],
+  "keywords": [
+    "graph-neural-networks",
+    "gatv2",
+    "pinn",
+    "chemoinformatics",
+    "rdkit",
+    "quantization",
+    "drug-discovery"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}
